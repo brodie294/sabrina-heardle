@@ -1,0 +1,695 @@
+[
+  {
+    "filename": "Sabrina Carpenter - 15 Minutes.mp3",
+    "title": "15 Minutes",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet (Deluxe)",
+    "duration": 191.544
+  },
+  {
+    "filename": "Sabrina Carpenter - A Nonsense Christmas.mp3",
+    "title": "A Nonsense Christmas",
+    "artist": "Sabrina Carpenter",
+    "album": "A Nonsense Christmas",
+    "duration": 153.144
+  },
+  {
+    "filename": "Sabrina Carpenter - All We Have Is Love.mp3",
+    "title": "All We Have Is Love",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 182.328
+  },
+  {
+    "filename": "Sabrina Carpenter - Almost Love.mp3",
+    "title": "Almost Love",
+    "artist": "Sabrina Carpenter",
+    "album": "Almost Love",
+    "duration": 221.088
+  },
+  {
+    "filename": "Sabrina Carpenter - Already Over.mp3",
+    "title": "Already Over",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 170.856
+  },
+  {
+    "filename": "Sabrina Carpenter - Bad for Business.mp3",
+    "title": "Bad for Business",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 188.376
+  },
+  {
+    "filename": "Sabrina Carpenter - Bad Reviews.mp3",
+    "title": "Bad Reviews",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet (Deluxe)",
+    "duration": 141.432
+  },
+  {
+    "filename": "Sabrina Carpenter - Bad Time.mp3",
+    "title": "Bad Time",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act I",
+    "duration": 184.56
+  },
+  {
+    "filename": "Sabrina Carpenter - because i liked a boy.mp3",
+    "title": "because i liked a boy",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 196.488
+  },
+  {
+    "filename": "Sabrina Carpenter - Bed Chem.mp3",
+    "title": "Bed Chem",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 171.912
+  },
+  {
+    "filename": "Sabrina Carpenter - Best Thing I Got.mp3",
+    "title": "Best Thing I Got",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 199.32
+  },
+  {
+    "filename": "Sabrina Carpenter - bet u wanna.mp3",
+    "title": "bet u wanna",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 191.064
+  },
+  {
+    "filename": "Sabrina Carpenter - Busy Woman.mp3",
+    "title": "Busy Woman",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet (Deluxe)",
+    "duration": 186.648
+  },
+  {
+    "filename": "Sabrina Carpenter - buy me presents.mp3",
+    "title": "buy me presents",
+    "artist": "Sabrina Carpenter",
+    "album": "fruitcake",
+    "duration": 177.408
+  },
+  {
+    "filename": "Sabrina Carpenter - Can't Blame a Girl for Trying.mp3",
+    "title": "Can't Blame a Girl for Trying",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 169.344
+  },
+  {
+    "filename": "Sabrina Carpenter - Christmas the Whole Year Round.mp3",
+    "title": "Christmas the Whole Year Round",
+    "artist": "Sabrina Carpenter",
+    "album": "Christmas the Whole Year Round",
+    "duration": 179.472
+  },
+  {
+    "filename": "Sabrina Carpenter - cindy lou who.mp3",
+    "title": "cindy lou who",
+    "artist": "Sabrina Carpenter",
+    "album": "fruitcake",
+    "duration": 121.392
+  },
+  {
+    "filename": "Sabrina Carpenter - Coincidence.mp3",
+    "title": "Coincidence",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 164.232
+  },
+  {
+    "filename": "Sabrina Carpenter - Couldn’t Make It Any Harder.mp3",
+    "title": "Couldn’t Make It Any Harder",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet (Deluxe)",
+    "duration": 179.904
+  },
+  {
+    "filename": "Sabrina Carpenter - Darling I'm a Mess.mp3",
+    "title": "Darling I'm a Mess",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 179.088
+  },
+  {
+    "filename": "Sabrina Carpenter - decode.mp3",
+    "title": "decode",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 188.208
+  },
+  {
+    "filename": "Sabrina Carpenter - Diamonds Are Forever.mp3",
+    "title": "Diamonds Are Forever",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act I",
+    "duration": 229.56
+  },
+  {
+    "filename": "Sabrina Carpenter - Don't Want It Back.mp3",
+    "title": "Don't Want It Back",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 181.896
+  },
+  {
+    "filename": "Sabrina Carpenter - Don’t Smile.mp3",
+    "title": "Don’t Smile",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 206.328
+  },
+  {
+    "filename": "Sabrina Carpenter - Don’t Worry I’ll Make You Worry.mp3",
+    "title": "Don’t Worry I’ll Make You Worry",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 222.36
+  },
+  {
+    "filename": "Sabrina Carpenter - Dumb & Poetic.mp3",
+    "title": "Dumb & Poetic",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 133.512
+  },
+  {
+    "filename": "Sabrina Carpenter - emails i can’t send.mp3",
+    "title": "emails i can’t send",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 104.448
+  },
+  {
+    "filename": "Sabrina Carpenter - Espresso.mp3",
+    "title": "Espresso",
+    "artist": "Sabrina Carpenter",
+    "album": "Espresso",
+    "duration": 175.968
+  },
+  {
+    "filename": "Sabrina Carpenter - Exhale.mp3",
+    "title": "Exhale",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 164.736
+  },
+  {
+    "filename": "Sabrina Carpenter - Eyes Wide Open.mp3",
+    "title": "Eyes Wide Open",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 192.744
+  },
+  {
+    "filename": "Sabrina Carpenter - Fast Times.mp3",
+    "title": "Fast Times",
+    "artist": "Sabrina Carpenter",
+    "album": "Fast Times",
+    "duration": 174.576
+  },
+  {
+    "filename": "Sabrina Carpenter - Feather.mp3",
+    "title": "Feather",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can’t send fwd:",
+    "duration": 185.592
+  },
+  {
+    "filename": "Sabrina Carpenter - Feels Like Loneliness.mp3",
+    "title": "Feels Like Loneliness",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 200.616
+  },
+  {
+    "filename": "Sabrina Carpenter - Go Go Juice.mp3",
+    "title": "Go Go Juice",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 193.344
+  },
+  {
+    "filename": "Sabrina Carpenter - Good Graces.mp3",
+    "title": "Good Graces",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 185.304
+  },
+  {
+    "filename": "Sabrina Carpenter - Goodbye.mp3",
+    "title": "Goodbye",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 225.12
+  },
+  {
+    "filename": "Sabrina Carpenter - Honeymoon Fades.mp3",
+    "title": "Honeymoon Fades",
+    "artist": "Sabrina Carpenter",
+    "album": "Honeymoon Fades",
+    "duration": 195.192
+  },
+  {
+    "filename": "Sabrina Carpenter - House Tour.mp3",
+    "title": "House Tour",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 169.248
+  },
+  {
+    "filename": "Sabrina Carpenter - how many things.mp3",
+    "title": "how many things",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 243.912
+  },
+  {
+    "filename": "Sabrina Carpenter - I'm Fakin.mp3",
+    "title": "I'm Fakin",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 175.344
+  },
+  {
+    "filename": "Sabrina Carpenter - In My Bed.mp3",
+    "title": "In My Bed",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 190.008
+  },
+  {
+    "filename": "Sabrina Carpenter - is it new years yet.mp3",
+    "title": "is it new years yet?",
+    "artist": "Sabrina Carpenter",
+    "album": "fruitcake",
+    "duration": 158.616
+  },
+  {
+    "filename": "Sabrina Carpenter - Juno.mp3",
+    "title": "Juno",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 223.224
+  },
+  {
+    "filename": "Sabrina Carpenter - Let Me Move You - From the Netflix film 'Work It'.mp3",
+    "title": "Let Me Move You - From the Netflix film \"Work It\"",
+    "artist": "Sabrina Carpenter",
+    "album": "Let Me Move You (From the Netflix film Work It)",
+    "duration": 147.096
+  },
+  {
+    "filename": "Sabrina Carpenter - Lie To Girls.mp3",
+    "title": "Lie To Girls",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 202.032
+  },
+  {
+    "filename": "Sabrina Carpenter - Lonesome.mp3",
+    "title": "Lonesome",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can’t send fwd:",
+    "duration": 187.632
+  },
+  {
+    "filename": "Sabrina Carpenter - Looking at Me.mp3",
+    "title": "Looking at Me",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 181.152
+  },
+  {
+    "filename": "Sabrina Carpenter - Manchild.mp3",
+    "title": "Manchild",
+    "artist": "Sabrina Carpenter",
+    "album": "Manchild",
+    "duration": 213.672
+  },
+  {
+    "filename": "Sabrina Carpenter - Mirage.mp3",
+    "title": "Mirage",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 205.512
+  },
+  {
+    "filename": "Sabrina Carpenter - Mona Lisa.mp3",
+    "title": "Mona Lisa",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act I",
+    "duration": 138.48
+  },
+  {
+    "filename": "Sabrina Carpenter - My Man on Willpower.mp3",
+    "title": "My Man on Willpower",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 197.856
+  },
+  {
+    "filename": "Sabrina Carpenter - Never Getting Laid.mp3",
+    "title": "Never Getting Laid",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 208.248
+  },
+  {
+    "filename": "Sabrina Carpenter - No Words.mp3",
+    "title": "No Words",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 212.616
+  },
+  {
+    "filename": "Sabrina Carpenter - Nobody’s Son.mp3",
+    "title": "Nobody’s Son",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 182.616
+  },
+  {
+    "filename": "Sabrina Carpenter - Nonsense.mp3",
+    "title": "Nonsense",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 163.68
+  },
+  {
+    "filename": "Sabrina Carpenter - On Purpose.mp3",
+    "title": "On Purpose",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 238.176
+  },
+  {
+    "filename": "Sabrina Carpenter - opposite.mp3",
+    "title": "opposite",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can’t send fwd:",
+    "duration": 168.216
+  },
+  {
+    "filename": "Sabrina Carpenter - Paris.mp3",
+    "title": "Paris",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act I",
+    "duration": 218.112
+  },
+  {
+    "filename": "Sabrina Carpenter - Please Please Please.mp3",
+    "title": "Please Please Please",
+    "artist": "Sabrina Carpenter",
+    "album": "Please Please Please",
+    "duration": 186.216
+  },
+  {
+    "filename": "Sabrina Carpenter - prfct.mp3",
+    "title": "prfct",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act I",
+    "duration": 166.56
+  },
+  {
+    "filename": "Sabrina Carpenter - Pushing 20.mp3",
+    "title": "Pushing 20",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 166.272
+  },
+  {
+    "filename": "Sabrina Carpenter - Read your Mind.mp3",
+    "title": "Read your Mind",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 207.888
+  },
+  {
+    "filename": "Sabrina Carpenter - Right Now.mp3",
+    "title": "Right Now",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 215.256
+  },
+  {
+    "filename": "Sabrina Carpenter - Run and Hide.mp3",
+    "title": "Run and Hide",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 209.664
+  },
+  {
+    "filename": "Sabrina Carpenter - santa doesn’t know you like i do.mp3",
+    "title": "santa doesn’t know you like i do",
+    "artist": "Sabrina Carpenter",
+    "album": "fruitcake",
+    "duration": 189.792
+  },
+  {
+    "filename": "Sabrina Carpenter - Seamless.mp3",
+    "title": "Seamless",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 186.48
+  },
+  {
+    "filename": "Sabrina Carpenter - Shadows.mp3",
+    "title": "Shadows",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 172.464
+  },
+  {
+    "filename": "Sabrina Carpenter - Sharpest Tool.mp3",
+    "title": "Sharpest Tool",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 218.328
+  },
+  {
+    "filename": "Sabrina Carpenter - Silver Nights.mp3",
+    "title": "Silver Nights",
+    "artist": "Sabrina Carpenter",
+    "album": "Silver Nights",
+    "duration": 146.544
+  },
+  {
+    "filename": "Sabrina Carpenter - Skin.mp3",
+    "title": "Skin",
+    "artist": "Sabrina Carpenter",
+    "album": "Skin",
+    "duration": 177.528
+  },
+  {
+    "filename": "Sabrina Carpenter - skinny dipping.mp3",
+    "title": "skinny dipping",
+    "artist": "Sabrina Carpenter",
+    "album": "skinny dipping",
+    "duration": 177.792
+  },
+  {
+    "filename": "Sabrina Carpenter - Slim Pickins.mp3",
+    "title": "Slim Pickins",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 152.232
+  },
+  {
+    "filename": "Sabrina Carpenter - Smoke and Fire.mp3",
+    "title": "Smoke and Fire",
+    "artist": "Sabrina Carpenter",
+    "album": "Smoke and Fire",
+    "duration": 225.048
+  },
+  {
+    "filename": "Sabrina Carpenter - Space.mp3",
+    "title": "Space",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 186.336
+  },
+  {
+    "filename": "Sabrina Carpenter - Sue Me.mp3",
+    "title": "Sue Me",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act I",
+    "duration": 179.256
+  },
+  {
+    "filename": "Sabrina Carpenter - Sugar Talking.mp3",
+    "title": "Sugar Talking",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 183.816
+  },
+  {
+    "filename": "Sabrina Carpenter - Take Off All Your Cool.mp3",
+    "title": "Take Off All Your Cool",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 183.792
+  },
+  {
+    "filename": "Sabrina Carpenter - Take You Back.mp3",
+    "title": "Take You Back",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 169.104
+  },
+  {
+    "filename": "Sabrina Carpenter - Taste.mp3",
+    "title": "Taste",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "duration": 157.32
+  },
+  {
+    "filename": "Sabrina Carpenter - Tears.mp3",
+    "title": "Tears",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 160.224
+  },
+  {
+    "filename": "Sabrina Carpenter - Tell Em.mp3",
+    "title": "Tell Em",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 280.488
+  },
+  {
+    "filename": "Sabrina Carpenter - The Middle of Starting Over.mp3",
+    "title": "The Middle of Starting Over",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 212.784
+  },
+  {
+    "filename": "Sabrina Carpenter - things i wish you said.mp3",
+    "title": "things i wish you said",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can’t send fwd:",
+    "duration": 162.792
+  },
+  {
+    "filename": "Sabrina Carpenter - Thumbs.mp3",
+    "title": "Thumbs",
+    "artist": "Sabrina Carpenter",
+    "album": "EVOLution",
+    "duration": 216.504
+  },
+  {
+    "filename": "Sabrina Carpenter - Too Young.mp3",
+    "title": "Too Young",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 254.376
+  },
+  {
+    "filename": "Sabrina Carpenter - Tornado Warnings.mp3",
+    "title": "Tornado Warnings",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 204.216
+  },
+  {
+    "filename": "Sabrina Carpenter - Two Young Hearts.mp3",
+    "title": "Two Young Hearts",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 233.64
+  },
+  {
+    "filename": "Sabrina Carpenter - Vicious.mp3",
+    "title": "Vicious",
+    "artist": "Sabrina Carpenter",
+    "album": "emails i can't send",
+    "duration": 149.928
+  },
+  {
+    "filename": "Sabrina Carpenter - We Almost Broke Up Again Last Night.mp3",
+    "title": "We Almost Broke Up Again Last Night",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 203.424
+  },
+  {
+    "filename": "Sabrina Carpenter - We'll Be The Stars.mp3",
+    "title": "We'll Be The Stars",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 186.912
+  },
+  {
+    "filename": "Sabrina Carpenter - When Did You Get Hot.mp3",
+    "title": "When Did You Get Hot?",
+    "artist": "Sabrina Carpenter",
+    "album": "Man’s Best Friend",
+    "duration": 145.44
+  },
+  {
+    "filename": "Sabrina Carpenter - White Flag.mp3",
+    "title": "White Flag",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 198.432
+  },
+  {
+    "filename": "Sabrina Carpenter - white xmas.mp3",
+    "title": "white xmas",
+    "artist": "Sabrina Carpenter",
+    "album": "fruitcake",
+    "duration": 146.232
+  },
+  {
+    "filename": "Sabrina Carpenter - Why.mp3",
+    "title": "Why",
+    "artist": "Sabrina Carpenter",
+    "album": "Why",
+    "duration": 171.144
+  },
+  {
+    "filename": "Sabrina Carpenter - Your Love's Like.mp3",
+    "title": "Your Love's Like",
+    "artist": "Sabrina Carpenter",
+    "album": "Eyes Wide Open",
+    "duration": 209.112
+  },
+  {
+    "filename": "Sabrina Carpenter, Dolly Parton - Please Please Please (feat. Dolly Parton).mp3",
+    "title": "Please Please Please (feat. Dolly Parton)",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet (Deluxe)",
+    "duration": 184.176
+  },
+  {
+    "filename": "Sabrina Carpenter, Jonas Blue - Alien.mp3",
+    "title": "Alien",
+    "artist": "Sabrina Carpenter",
+    "album": "Alien",
+    "duration": 174.888
+  },
+  {
+    "filename": "Sabrina Carpenter, Saweetie - I Can't Stop Me.mp3",
+    "title": "I Can't Stop Me",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act II",
+    "duration": 222.144
+  },
+  {
+    "filename": "Sabrina Carpenter, UHMEER - Hold Tight.mp3",
+    "title": "Hold Tight",
+    "artist": "Sabrina Carpenter",
+    "album": "Singular Act I",
+    "duration": 175.2
+  }
+]
